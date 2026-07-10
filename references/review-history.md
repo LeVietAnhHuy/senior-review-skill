@@ -51,6 +51,45 @@ All rounds were given on the O-FH calibrated tail-reliability manuscripts
     'reference [29]' line that once spilled to page 14.)
 19. "Absolutely must not look like technical notes." → S1, stated as absolute.
 
+## Round 3 — apparatus, algorithms, evaluation rigor (general standards)
+
+Each item is recorded as the *general* reviewer rule it generalizes to, not the
+paper-specific instance that prompted it.
+
+20. "The introduction should be longer." -> S6 introduction-depth: fully motivate
+    problem, tension, and gap before contributions.
+21. "Add a table showing positioning in the literature - compare this paper with prior
+    published work and state which of their remaining problems this paper solves." -> S3
+    positioning/gap table (one row per prior line + a "This work" row).
+22. "Make the pipeline figure smaller; the font need not be so large." -> S4 right-size
+    figures (legible but not dominating; oversized is as much a finding as too-small).
+23. "Several terms are unfamiliar - check them." -> S3 notion audit (already a standard;
+    reaffirmed).
+24. "Values taken from standardization are scattered across sections - consolidate them
+    into one paragraph or a table and say where each value is used." -> S3
+    standardization-constant table (quantity | value | source | where used) + inline
+    derivations reduced to pointers.
+25. "The algorithm looks unremarkable; instead of generic wording, reference the
+    equations - e.g. a step that computes a quantity should cite the formula number." ->
+    S3 equation-referenced algorithms (and number any load-bearing formula the paper left
+    inline so a step can cite it).
+26. "If an evaluation metric is not widely used, state why you use it and how it appears
+    in the evaluation." -> S6 metric justification.
+27. "Are the evaluation topologies your own or taken from another paper? If taken, cite;
+    if cited, also build some of your own with high real-world applicability." -> S6
+    scenario/topology provenance and realism.
+28. "Values common to everything need not go in a table - put them in the text; I am not
+    sure this settings table should stay." -> S4 tables hold distinguishing values only;
+    move constants common to all cases to prose.
+29. "For each simulation-result paragraph, add a line explaining *why* (theoretically) we
+    get that result." -> S6 per-result theoretical mechanism.
+30. "Add a notation table so the symbols are easy to follow." -> S3 notation table.
+
+Round-3 execution also surfaced a general layout lesson now in S5: with many floats, it
+is **float area, not word count**, that sets the page count - converting an added
+full-width `table*` to single-column, or right-sizing a figure, reclaims more space than
+cutting prose, and prose should not be over-cut to win a battle a float change would win.
+
 ## Standing house rules (project memory, bound the review itself)
 
 - Every number in the paper must trace to committed artifacts; a review fix may
